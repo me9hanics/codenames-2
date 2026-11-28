@@ -9,3 +9,11 @@
 - [ ] A documented local command starts the browser application and displays a deterministic developer match.
 - [ ] The match state, inputs, commands, and resulting events are serializable and exercised through automated behavioural tests.
 - [ ] The browser UI does not become the source of truth for rule validation or hidden-information visibility.
+
+## Source awareness
+
+- `data/reference-implementations/lifecycle-and-projection-matrix.json` records
+  clean-room observations from SRC-21 and SRC-23: derive separate operative and
+  spymaster projections from authoritative state. SRC-31 and
+  `data/ui-reference/` may inform a temporary original demo flow only; they do
+  not supply rules, tests, styling or authority behaviour.

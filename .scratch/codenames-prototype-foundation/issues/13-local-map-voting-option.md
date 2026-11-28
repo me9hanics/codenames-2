@@ -9,3 +9,9 @@
 - [ ] The option is selectable only when its defined prerequisites are met and remains explainable before and during the match.
 - [ ] The local match applies votes, eligibility, timing, ties, and outcomes exactly as specified.
 - [ ] Automated behavioural coverage demonstrates the mode's key paths, and its domain events appear in the exported history.
+
+## Source awareness
+
+- No retained source specifies map-voting rules. SRC-30 is relevant only as a
+  clean-room reminder to explain supported configuration and record resulting
+  events; this ticket must use its own human-approved mode specification.

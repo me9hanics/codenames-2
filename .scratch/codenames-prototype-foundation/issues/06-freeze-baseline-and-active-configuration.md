@@ -9,3 +9,10 @@
 - [ ] The baseline rules answer every ordinary player action and each match-ending outcome without requiring an implementation to guess.
 - [ ] Launch configuration distinguishes supported selectable options from future-only hooks and gives each active option a short explanation.
 - [ ] At least one worked match scenario can be used as a behavioural acceptance example for the rules core.
+
+## Source awareness
+
+- SRC-30 is a clean-room reminder to distinguish supported configuration from
+  private information and to explain settings near setup. It supplies no
+  baseline rules, wording, printable layout or implementation; the baseline
+  remains a human-owned decision.
