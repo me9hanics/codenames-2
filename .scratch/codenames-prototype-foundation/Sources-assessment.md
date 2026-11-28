@@ -4,9 +4,9 @@ For words, these seem still relevant:
 - SRC-04: proposes the Cultural Codes dataset for playing but is mostly for "playstyle" - has a 100 word dataset, but that is not much, can be ignored (although copied it out now).  - In the "backlog" we should have the game bots task (spymaster bot, operator bot), may be useful to check this at that time too.
 - SRC-08: Useful words list at https://github.com/SuveenE/codenames-ai/blob/c87ce7648f3339597811d2f62122a5403fb3b390/data/wordsList.ts  - I put it under data\words\en\codenames-ai.ts . Also seems rather useful for codenames bot. Can be played under https://codenames.suveenellawela.com/ but requires OpenAI keys.
 - SRC-11: has 441 words: https://github.com/commonsense/codenames/blob/841e9fa7c8d0ff17705d8e4c79a5c686a3f8fd9b/codenames/data/codenames-words.txt which was exported, but is minimal and old repo, the source can be ignored (whether the "data" will be used)
-- SRC-12: Extracted the two wordpacks for further reference (e.g. data\words\it\mich1803_Codenames-LLM.txt and so) - repo can be useful the bot-related tasks 
-- SRC-14: Certainly need the embeddings. I don't know if the wordlist is needed (I can't tell if the embeddings are only for those words?)  - After that is gathered, repo further can be ignored 
-- SRC-20: really nice wordpacks although have to "process" them - colleted the raw under here, for further work that repo can be dismissed. 
+- SRC-12: Extracted the two wordpacks for further reference (e.g. data\words\it\mich1803_Codenames-LLM.txt and so) - repo can be useful the bot-related tasks
+- SRC-14: Certainly need the embeddings. I don't know if the wordlist is needed (I can't tell if the embeddings are only for those words?)  - After that is gathered, repo further can be ignored
+- SRC-20: really nice wordpacks although have to "process" them - colleted the raw under here, for further work that repo can be dismissed.
 
 
 For embeddings / later bot work:
@@ -24,4 +24,3 @@ For later implementation work:
 - SRC-10, SRC-18, SRC-21, SRC-23 and SRC-27 are still useful for separating pre-game, authoritative match state, role-specific views, room state and transport. The useful facts are collected cleanly under data\reference-implementations\, not copied implementation.
 - SRC-24 and SRC-25 are useful for shared-board/private-device and pass-the-device privacy decisions in the local demo. SRC-30 is useful for explaining supported configuration and private information. SRC-31 is only useful for making setup / play / result easy to understand in a demo.
 - SRC-01 / SRC-02 / SRC-05 / SRC-09 remain later bot-research sources only. SRC-07 / SRC-13 / SRC-15 have nothing useful enough yet. SRC-16 is an answer-extraction/XSS-support tool, so should not be used here. SRC-19 remains only a temporary visual-reference source; SRC-32, SRC-33 and SRC-34 are not actionable.
-
