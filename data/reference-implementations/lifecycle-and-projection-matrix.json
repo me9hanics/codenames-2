@@ -1,0 +1,69 @@
+{
+  "format": "clean-room-reference/v1",
+  "scope": "Researcher-authored facts only; no upstream code, assets, word data, command spelling, or UI design.",
+  "baseline_lifecycle": [
+    {
+      "stage": "room preparation",
+      "permitted_concerns": ["membership", "team and role assignment", "supported configuration", "start eligibility"],
+      "future_tickets": ["11", "14", "15"],
+      "reference_sources": ["SRC-06", "SRC-10", "SRC-18", "SRC-31"],
+      "clean_room_lesson": "Make preparation distinct from active play, and validate its transition in the authoritative layer."
+    },
+    {
+      "stage": "active turn",
+      "permitted_concerns": ["active team", "role allowed to submit the next action", "clue-or-selection progression", "explicit turn end"],
+      "future_tickets": ["09", "11", "14"],
+      "reference_sources": ["SRC-10", "SRC-21", "SRC-23", "SRC-31"],
+      "clean_room_lesson": "Represent turn and role as match state, and reject actions that are not valid for that state."
+    },
+    {
+      "stage": "completed match",
+      "permitted_concerns": ["terminal outcome", "history", "read-only viewing", "new match"],
+      "future_tickets": ["11", "12", "15"],
+      "reference_sources": ["SRC-03", "SRC-18", "SRC-31"],
+      "clean_room_lesson": "A result is a terminal, inspectable state; starting again must create a new match rather than revive the old one."
+    }
+  ],
+  "projection_matrix": [
+    {
+      "viewer": "public or operative participant",
+      "may_receive": ["card labels", "revealed results", "current public turn and clue", "public configuration summary"],
+      "must_not_receive_before_reveal": ["unrevealed ownership or hidden role assignment"],
+      "future_tickets": ["09", "11", "14", "15"],
+      "reference_sources": ["SRC-21", "SRC-23", "SRC-24", "SRC-25"]
+    },
+    {
+      "viewer": "spymaster or authorised private role",
+      "may_receive": ["the same public state", "authorised hidden board information"],
+      "delivery_constraint": "Use an independently authorised private projection; a shared display or exported public history must not become that projection.",
+      "future_tickets": ["11", "12", "14", "15"],
+      "reference_sources": ["SRC-21", "SRC-23", "SRC-24"]
+    },
+    {
+      "viewer": "reconnecting or late room client",
+      "may_receive": ["current projection appropriate to its current authorised role", "ordered public history allowed by room policy"],
+      "must_not_receive": ["hidden data merely because it appeared in an earlier server snapshot"],
+      "future_tickets": ["14", "15"],
+      "reference_sources": ["SRC-18", "SRC-23", "SRC-27"]
+    }
+  ],
+  "configuration_reference": {
+    "safe_baseline_fields": ["approved catalogue identity", "generation seed", "supported variation selection", "effective settings", "configuration schema/version"],
+    "record_with_history": ["effective configuration", "generation information", "accepted meaningful events", "terminal outcome"],
+    "defer_until_explicitly_designed": ["accounts", "ratings", "timers", "AI-generated content", "user-created catalogues", "picture or emoji boards", "persistent statistics"],
+    "future_tickets": ["10", "12", "13"],
+    "reference_sources": ["SRC-18", "SRC-30"]
+  },
+  "adapter_boundary": {
+    "match_core_owns": ["command validation", "state transition", "role projection", "domain-event creation"],
+    "room_or_platform_adapter_owns": ["identity translation", "room membership transport", "credential handling", "delivery and reconnect mechanics"],
+    "future_tickets": ["08", "09", "14", "15", "16"],
+    "reference_sources": ["SRC-06", "SRC-18", "SRC-27"]
+  },
+  "demo_design_only": {
+    "phase_shape": ["setup", "playing", "end"],
+    "future_tickets": ["09", "11", "12"],
+    "reference_sources": ["SRC-31"],
+    "clean_room_lesson": "A compact three-stage demonstration can make the first local slice legible, but it is not an authoritative rules or privacy model."
+  }
+}
