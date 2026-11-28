@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-11-28",
+  "kind": "clean_room_ui_reference_metadata",
+  "scope": "Non-rendered observations derived from registered, pinned sources. This file contains no source code, UI copy, screenshots, fonts, icons, card art, word lists, or visual styling values.",
+  "allowed_demo_use": "Use only as a planning checklist when authoring an original, temporary browser UI. It is not a runtime asset pack or permission to reproduce a source screen or branded presentation.",
+  "observations": [
+    {
+      "source_id": "SRC-03",
+      "source_url": "https://github.com/Pbatch/Codenames",
+      "commit": "4495585ef9a5770162ef5ff3e7c2f760e23ecb32",
+      "original_paths": ["README.md", "templates/html/page.html", "templates/js/main.js"],
+      "licence_state": "MIT software licence; this assessment permits reference only, not adaptation.",
+      "reference_only_flow": ["board", "clue", "selection outcome", "result", "restart"],
+      "intended_demo_use": "Check that an original local UI exposes the complete basic loop."
+    },
+    {
+      "source_id": "SRC-18",
+      "source_url": "https://github.com/hbx-luv/codetango",
+      "commit": "f6164e8fedf16620743beb4d242c3326c2301d02",
+      "original_paths": ["README.md", "src/app/components/pregame/pregame.component.html", "src/app/components/game/game.component.html"],
+      "licence_state": "GPL-3.0 software licence; this assessment permits reference only, not adaptation.",
+      "reference_only_flow": ["room entry", "participant readiness", "team and role assignment", "active match", "history or result"],
+      "intended_demo_use": "Keep later room and role screens distinct from the rules core without adopting Firebase, account, or art dependencies."
+    },
+    {
+      "source_id": "SRC-19",
+      "source_url": "https://github.com/benjamintd/codegame.cards",
+      "commit": "5c8bfc84737bf3e227dde4ef920b6b8e89a4b20b",
+      "original_paths": ["README.md", "components/JoinGame.tsx", "components/GameBoard.tsx", "components/GameOver.tsx"],
+      "licence_state": "No repository licence found at this commit; reference only.",
+      "reference_only_flow": ["join", "board interaction", "role-dependent controls", "game result"],
+      "intended_demo_use": "Use only to test that the original UI makes the current phase and valid actions legible."
+    },
+    {
+      "source_id": "SRC-24",
+      "source_url": "https://github.com/raphaelaleixo/Codewords",
+      "commit": "2f2cdd0a27be4663533c17d7f4eef1a6f00ed14b",
+      "original_paths": ["README.md", "src/components/Setup.vue", "src/components/Game.vue", "src/components/game/TurnIndicator.vue"],
+      "licence_state": "No repository licence found at this commit; reference only.",
+      "reference_only_flow": ["shared board", "private role view", "turn indication", "completion"],
+      "intended_demo_use": "Validate that the original prototype has a clean role-projection seam and does not reveal hidden information to an operative."
+    },
+    {
+      "source_id": "SRC-25",
+      "source_url": "https://github.com/jthemphill/codenames",
+      "commit": "0cde1ee877ac2d807b48043b8b56bcbdae7cf003",
+      "original_paths": ["README.md"],
+      "licence_state": "No repository licence found at this commit; reference only.",
+      "reference_only_flow": ["private key handoff", "local role privacy"],
+      "intended_demo_use": "Consider a future local pass-the-device privacy constraint without retaining source implementation or content."
+    },
+    {
+      "source_id": "SRC-30",
+      "source_url": "https://github.com/wahlstedt/codebook",
+      "commit": "bda12263ff4e03130f5ce366c83f2a07afaeb3bc",
+      "original_paths": ["README.md", "index.html"],
+      "licence_state": "No repository licence found at this commit; reference only.",
+      "reference_only_flow": ["configuration explanation", "private player information", "turn record"],
+      "intended_demo_use": "Inform original, plain-language configuration and event-history affordances only."
+    },
+    {
+      "source_id": "SRC-31",
+      "source_url": "https://github.com/egorfedorov/gamestol",
+      "commit": "3a90e8edb3ab91a4587f129c64db8618f71af544",
+      "original_paths": ["README.md", "src/games/CodenamesGame.tsx", "src/components/PlayerSetup.tsx"],
+      "licence_state": "No licence file found at this commit despite a README licence claim; reference only pending a verifiable grant.",
+      "reference_only_flow": ["setup", "playing", "end", "play again"],
+      "intended_demo_use": "Keep an original UI's phase transitions understandable on a small screen."
+    }
+  ]
+}
