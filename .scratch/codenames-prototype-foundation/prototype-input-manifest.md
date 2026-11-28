@@ -9,10 +9,12 @@ other than the project-authored demo catalogue below.
 
 | Input | Path | Language | Recorded provenance | Integrity | Permitted use |
 | --- | --- | --- | --- | --- | --- |
-| Project-authored demo catalogue | `data/words/en/demo.txt` | English (`en`) | Created and supplied by the project maintainer for this demo on 2026-11-28; it is not represented as a third-party or official game word list. | 250 non-empty, distinct entries; SHA-256 `f9b9eab95f521a906636119a0a11306035da0d22efb25e8861d623fbe55c7c7d` | Deterministic local-demo boards only. |
+| Project-authored demo catalogue | `data/words/en/demo.txt` | English (`en`) | Created and supplied by the project maintainer for this demo on 2026-11-28; it is not represented as a third-party or official game word list. | 250 non-empty, distinct entries; LF-normalized SHA-256 `0d32a7287c8e841e159e6c60b080f753239e8a770916f7452ce340ae900f546f` | Deterministic local-demo boards only. |
 
-`data/words/en/LoL_words.txt` is an empty, unapproved placeholder (SHA-256 of
-the empty file). It is retained in the repository but is not catalogue input.
+`data/words/en/LoL_words.txt` contains 137 distinct entries (LF-normalized
+SHA-256 `c991728dc4543b5fcd4dcb2312aaac3222fc2436724d072ce6394fcabd678ac6`)
+but remains retained research material, not catalogue input, until ticket 20
+records its provenance and content-quality review.
 
 ## Explicitly absent or deferred inputs
 

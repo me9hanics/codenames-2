@@ -1,0 +1,137 @@
+Attack Damage
+Baron
+Bot Lane
+Champion
+Cooldown
+Dragon
+Eliminations
+Elder Dragon
+Experience
+Flash
+Fountain
+Gold
+Jungle
+Kills
+Krug
+Mid Lane
+Minion
+Nexus
+Pentakill
+Recall
+Red Buff
+Rift Herald
+Rune
+Summoner
+Top Lane
+Turret
+Ward
+Blue Buff
+Top
+Mid
+ADC
+Marksman
+Mage
+Assassin
+Tank
+Fighter
+Ahri
+Akali
+Anivia
+Ashe
+Aatrox
+Caitlyn
+Darius
+Diana
+Evelynn
+Ezreal
+Garen
+Jinx
+Katarina
+Lee Sin
+Leona
+Lux
+Miss Fortune
+Nami
+Nasus
+Nunu
+Orianna
+Pantheon
+Pyke
+Riven
+Rengar
+Ryze
+Shaco
+Soraka
+Teemo
+Thresh
+Tristana
+Tryndamere
+Vayne
+Veigar
+Warwick
+Xin Zhao
+Yasuo
+Zed
+Zilean
+Zyra
+Ability
+Auto Attack
+Base
+Buff
+Bush
+Bounty
+CC
+Combo
+Crit
+Crowd Control
+Dodge
+Farm
+Feeder
+Gank
+Healing
+Inhibitor
+Kiting
+Lantern
+Last Hit
+Lethality
+Map
+Meta
+Minimap
+Nerf
+Pings
+Poke
+Roam
+Scaling
+Shield
+Smite
+Snowball
+Stun
+Ultimate
+Vision
+Wave
+Hextech
+Poro
+Sentinel
+Demon
+Void
+Rift
+Arcane
+Aram
+Classic
+Ranked
+Normal
+Draft
+Blind Pick
+Clash
+Emote
+Skin
+Champion Mastery
+Mastery
+Summoner Spells
+Ghost
+Teleport
+Ignite
+Heal
+Barrier
+Cleanse
+Exhaust
