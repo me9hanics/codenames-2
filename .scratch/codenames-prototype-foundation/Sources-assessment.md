@@ -5,7 +5,6 @@ For words, these seem still relevant:
 - SRC-08: Useful words list at https://github.com/SuveenE/codenames-ai/blob/c87ce7648f3339597811d2f62122a5403fb3b390/data/wordsList.ts  - I put it under data\words\en\codenames-ai.ts . Also seems rather useful for codenames bot. Can be played under https://codenames.suveenellawela.com/ but requires OpenAI keys.
 - SRC-11: has 441 words: https://github.com/commonsense/codenames/blob/841e9fa7c8d0ff17705d8e4c79a5c686a3f8fd9b/codenames/data/codenames-words.txt which was exported, but is minimal and old repo, the source can be ignored (whether the "data" will be used)
 - SRC-12: Extracted the two wordpacks for further reference (e.g. data\words\it\mich1803_Codenames-LLM.txt and so) - repo can be useful the bot-related tasks
-- SRC-14: Certainly need the embeddings. I don't know if the wordlist is needed (I can't tell if the embeddings are only for those words?)  - After that is gathered, repo further can be ignored
 - SRC-20: really nice wordpacks although have to "process" them - colleted the raw under here, for further work that repo can be dismissed.
 
 
@@ -16,6 +15,7 @@ For embeddings / later bot work:
 
 For picture data and UI designs:
 - SRC-22 / SRC-28 / SRC-29: none had a useful non-branded picture asset we should take. The useful thing is the interaction/layout idea, not its cards, scans, generated pictures, templates, fonts, logos or Codenames presentation.
+SRC-29 has nice images. AI generated. While the original pictures cannot be collected, the style should be the inspiration for later.
 - SRC-03 / SRC-18 / SRC-19 / SRC-24 / SRC-25 / SRC-30 / SRC-31: I collected clean-room observations under data\ui-reference\ rather than copying screens or styling. They cover setup, role-aware play, private views, result and restart. The one simple SVG checked (SRC-31) was its GS lettermark, so it is source branding and not useful for us.
 - If we later find a genuinely non-branded, author-created or separately licensed picture/emoji asset, it can be collected for a demo with its exact source path, pin, licence evidence, credit and a demo-only/release-ready note. We need an asset-level manifest before treating pixels as part of the product.
 
