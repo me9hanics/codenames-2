@@ -1,0 +1,11 @@
+# 05: Publish the approved prototype-input manifest
+
+**What to build:** A small, explicit manifest of the external inputs allowed in the prototype: its candidate word source, any permitted relatedness experiment, and any temporary visual references. It makes attribution, replacement obligations, and excluded sources visible before application work begins.
+
+**Blocked by:** 02: Assess word, language, and semantic-data candidates; 03: Assess implementation and UI-reference candidates; 04: Assess picture, emoji, and visual-reference candidates.
+
+**Status:** ready-for-agent
+
+- [ ] Every registered source has a final decision or an explicit follow-up owner; no unreviewed candidate is implicitly approved.
+- [ ] The manifest names an initial word-input route that can provide at least 100 usable words with recorded provenance.
+- [ ] The manifest records required notices and clearly marks temporary reference material that must not become a durable product dependency.
