@@ -39,7 +39,8 @@ starting a later milestone early.
 
 | ID | Ticket | Depends on | Status |
 | --- | --- | --- | --- |
-| 18 | [Evaluate multilingual embeddings for optional semantic board selection](18-evaluate-multilingual-embeddings-for-semantic-selection.md) | 10 | ready-for-human |
+| 19 | [Research related-word approaches and an implementation seam](19-research-related-word-approaches-and-implementation-seam.md) | — | ready-for-agent |
+| 18 | [Evaluate multilingual embeddings for optional semantic board selection](18-evaluate-multilingual-embeddings-for-semantic-selection.md) | 10, 19 | ready-for-human |
 
 ## M3 — First differentiating mode
 

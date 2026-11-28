@@ -8,7 +8,8 @@ and decides whether an opt-in semantic profile is worth a later playtest. It
 does not alter the approved catalogue, default seeded board generation, or
 match rules.
 
-**Blocked by:** 10: Package the approved initial word catalogue.
+**Blocked by:** 10: Package the approved initial word catalogue; 19: Research
+related-word approaches and an implementation seam.
 
 **Status:** ready-for-human
 
