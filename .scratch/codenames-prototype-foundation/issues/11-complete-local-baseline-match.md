@@ -9,3 +9,10 @@
 - [ ] A local group can complete an ordinary winning game and an immediate losing-card game without manual state changes.
 - [ ] Operative views never reveal unrevealed ownership, while a spymaster projection provides the permitted ownership information.
 - [ ] Automated command-level tests cover creation, valid turns, rejected commands, every reveal outcome, terminal matches, and new-match behaviour.
+
+## Source awareness
+
+- The clean-room lifecycle/projection matrix retains relevant observations from
+  SRC-03, SRC-10, SRC-21 and SRC-23. SRC-24 and SRC-25 also flag the
+  shared-board/private-device and pass-the-device privacy boundary. Treat all
+  as checklists; implement original commands, views, tests and presentation.

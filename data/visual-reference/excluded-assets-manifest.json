@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-11-28",
+  "external_assets_included": false,
+  "purpose": "Records evaluated visual material deliberately not extracted into the demo.",
+  "exclusions": [
+    {"source_id": "SRC-22", "url": "https://github.com/dcmouser/cnpaperplay", "commit": "78d65c3cc95749ae396c2c574d025bc8ea2cd25c", "paths": ["documentation/cnpaperplay_translatorpack/", "source/data/"], "reason": "GPL-covered printable-game material has no per-asset provenance, and the register limits this source to abstract layout study."},
+    {"source_id": "SRC-28", "url": "https://github.com/samdemaeyer/codenames-pictures", "commit": "a01b650ecc03fb3b9b535659dd046fcc9d4fd167", "paths": ["public/images/cards/", "public/images/docs/spymaster-key-example.png", "src/logo.svg"], "reason": "No repository or per-picture licence; picture cards, screenshots, and visual identity are rejected inputs."},
+    {"source_id": "SRC-29", "url": "https://github.com/Schluggi/codenames", "commit": "1130ebe546d2ccf5485c2423257c83cede07c45d", "paths": ["codenames/static/img/cards/", "codenames/static/img/codes/pictures/", "screenshots/"], "reason": "MIT software licence does not establish image rights; README describes generated and scanned-image routes, neither of which supplies an asset-level reusable licence."},
+    {"source_id": "SRC-03", "url": "https://github.com/Pbatch/Codenames", "commit": "4495585ef9a5770162ef5ff3e7c2f760e23ecb32", "paths": ["images/codenames_1.PNG", "images/codenames_2.PNG", "images/codenames_3.PNG", "images/formula.PNG"], "reason": "Screenshots and presentation remain reference-only despite the MIT software licence; the project decision forbids copying a source visual identity."},
+    {"source_id": "SRC-18", "url": "https://github.com/hbx-luv/codetango", "commit": "f6164e8fedf16620743beb4d242c3326c2301d02", "paths": ["src/assets/characters/", "src/assets/emoji-remix/", "src/assets/memes/", "src/assets/icon/"], "reason": "GPL software and the README do not establish creator, licence, moderation, or attribution evidence for bundled images and icons."},
+    {"source_id": "SRC-19", "url": "https://github.com/benjamintd/codegame.cards", "commit": "5c8bfc84737bf3e227dde4ef920b6b8e89a4b20b", "paths": ["public/emoji-apple-64/", "public/discord.svg", "public/icon-192.png"], "reason": "No repository licence; README credits a third-party Freepik icon and does not clear bundled media."},
+    {"source_id": "SRC-24", "url": "https://github.com/raphaelaleixo/Codewords", "commit": "2f2cdd0a27be4663533c17d7f4eef1a6f00ed14b", "paths": ["src/assets/", "public/img/icons/", "public/social-media.jpg"], "reason": "No repository licence and README credits third-party image/design resources; no asset-level permission is recorded."},
+    {"source_id": "SRC-25", "url": "https://github.com/jthemphill/codenames", "commit": "0cde1ee877ac2d807b48043b8b56bcbdae7cf003", "paths": ["repository contents"], "reason": "No repository licence and no safe visual asset candidate were established."},
+    {"source_id": "SRC-30", "url": "https://github.com/wahlstedt/codebook", "commit": "bda12263ff4e03130f5ce366c83f2a07afaeb3bc", "paths": ["repository contents and generated printable output"], "reason": "No repository licence; printable layouts and word content are reference-only and must be independently re-authored."},
+    {"source_id": "SRC-31", "url": "https://github.com/egorfedorov/gamestol", "commit": "3a90e8edb3ab91a4587f129c64db8618f71af544", "paths": ["public/favicon.svg", "source presentation and game content"], "reason": "The favicon is a GS monogram and therefore source branding; no licence file was found at the pin, so neither it nor other presentation assets are extracted."}
+  ]
+}

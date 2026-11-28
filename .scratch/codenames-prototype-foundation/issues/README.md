@@ -33,6 +33,14 @@ starting a later milestone early.
 | 10 | [Package the approved initial word catalogue](10-package-initial-word-catalogue.md) | 05, 09 | ready-for-agent |
 | 11 | [Deliver a complete local baseline match](11-complete-local-baseline-match.md) | 06, 09, 10 | ready-for-agent |
 | 12 | [Make configuration and match history explainable](12-explain-configuration-and-history.md) | 11 | ready-for-agent |
+| 17 | [Refine the original demo UI and preserve a card-media seam](17-refine-demo-ui-and-card-media-seam.md) | 12 | ready-for-agent |
+
+## M2.5 — Optional semantic content experiment
+
+| ID | Ticket | Depends on | Status |
+| --- | --- | --- | --- |
+| 19 | [Research related-word approaches and an implementation seam](19-research-related-word-approaches-and-implementation-seam.md) | — | ready-for-agent |
+| 18 | [Evaluate multilingual embeddings for optional semantic board selection](18-evaluate-multilingual-embeddings-for-semantic-selection.md) | 10, 19 | ready-for-human |
 
 ## M3 — First differentiating mode
 
@@ -52,6 +60,12 @@ starting a later milestone early.
 | ID | Ticket | Depends on | Status |
 | --- | --- | --- | --- |
 | 16 | [Run the game as a Discord Activity in a private test server](16-discord-private-test-server.md) | 08, 15 | ready-for-human |
+
+## M6 — Catalogue quality hardening
+
+| ID | Ticket | Depends on | Status |
+| --- | --- | --- | --- |
+| 20 | [Review catalogue sensitivity and normalization](20-review-catalogue-sensitivity-and-normalization.md) | 10 | ready-for-human |
 
 ## Frontier
 

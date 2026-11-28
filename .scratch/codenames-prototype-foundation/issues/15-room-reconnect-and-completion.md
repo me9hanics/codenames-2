@@ -9,3 +9,10 @@
 - [ ] The chosen policy for late join, reconnect, and disconnect is visible to players and covered by room-level tests.
 - [ ] A reconnecting client receives the correct current projection without learning hidden card ownership it was not entitled to see.
 - [ ] A completed room remains viewable according to the policy and does not accept further gameplay commands.
+
+## Source awareness
+
+- SRC-10, SRC-18, SRC-21, SRC-23 and SRC-27 are useful only as clean-room
+  prompts: reconnect must receive a censored current projection, and room
+  lifecycle must remain separate from terminal match state. The ticket defines
+  the actual policy and tests independently.
