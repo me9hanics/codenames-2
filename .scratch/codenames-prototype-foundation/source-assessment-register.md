@@ -68,6 +68,25 @@ appears exactly once. The candidate source list itself remains the historical
 input; additions discovered during assessment belong in a later register update
 with their own pinned revision and rationale.
 
+## Ticket 02 assessment: word, language, and semantic data
+
+This incoming assessment supersedes the intake prompts and unassessed decisions
+in the table for SRC-04, 08, 11, 12, 14, 17, 20, and 26. Evidence was checked
+at the pinned revisions on 2026-11-28. No candidate is approved as an initial
+input: the deterministic baseline needs a separately selected, licensed
+catalogue, and semantic relatedness remains optional and separately evaluated.
+
+| ID | Pinned evidence and conclusion |
+| --- | --- |
+| SRC-04 | The [README](https://github.com/SALT-NLP/codenames/blob/9bf4550e681f7a42ac406439b00b0c717f59f13c/README.md) identifies a Cultural Codes dataset but the root has no licence; its 100-word nested list has no provenance, language metadata, or moderation record. **Awaiting follow-up**; no data input approved. |
+| SRC-08 | The [MIT licence](https://github.com/SuveenE/codenames-ai/blob/c87ce7648f3339597811d2f62122a5403fb3b390/LICENSE) covers software, not a 1,345-string list whose README points to SRC-20; its OpenAI-keyed client is not a reproducible semantic input. **Awaiting follow-up** pending independent word rights and content review. |
+| SRC-11 | The [candidate word list](https://github.com/commonsense/codenames/blob/841e9fa7c8d0ff17705d8e4c79a5c686a3f8fd9b/codenames/data/codenames-words.txt) has 440 distinct entries but its repository has no root licence, README, provenance, language metadata, or sensitive-content guidance. **Rejected as input**. |
+| SRC-12 | The [README](https://github.com/mich1803/Codenames-LLM/blob/7b657983300b40416f941b002a26d60cbcfb77ed/README.md) describes LLM play, while English/Italian word files lack origin and moderation evidence; its [runner](https://github.com/mich1803/Codenames-LLM/blob/7b657983300b40416f941b002a26d60cbcfb77ed/codenamesLLM.py) fetches a moving word list and uses provider keys. **Awaiting follow-up**. |
+| SRC-14 | The [README](https://github.com/LenaFleischer/musical-chainsaw-NPL/blob/1c7d0398fde7425fa5e17bdd03fabaf1b02645d0/README.md) identifies an assignment, not data rights; its 400-word list and assumed embeddings have no upstream licence or provenance. **Rejected as input**. |
+| SRC-17 | The [GPL-3.0-or-later licence](https://github.com/lukesrw/codenames-assistant/blob/97e552e6e44e49852e72f1b19140bd60336e2a66/LICENSE) covers a browser assistant, not a catalogue or embedding dataset; it opens external dictionary/Wikipedia links. **Reference only**. |
+| SRC-20 | The [README](https://github.com/jacksun007/codenames/blob/975a2d6ffad1e70f138b47910779ab6c11ae5b71/README.md) describes expansion/add-on lists but grants no redistribution rights or per-pack provenance. **Rejected as input**. |
+| SRC-26 | The root [README](https://github.com/allenai/codenames/blob/b130fe49cdfb3474b7ba717f60adedc6eb059dd5/README.md) has no root licence; a nested MIT file does not clear root data. Its [data fetcher](https://github.com/allenai/codenames/blob/b130fe49cdfb3474b7ba717f60adedc6eb059dd5/get-data.sh) retrieves ConceptNet embeddings, which need separate licence, attribution, version, runtime, and quality review. **Awaiting follow-up**; semantic method is reference-only. |
+
 ## Visual-reference assessment (ticket 04, 2026-11-28)
 
 Scope is the register's three `Visual/reference material only` entries
