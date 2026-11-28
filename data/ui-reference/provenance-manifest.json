@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "artifact": "data/ui-reference/source-ui-observations.json",
+  "artifact_kind": "project-authored factual metadata",
+  "external_material_included": false,
+  "permitted_demo_use": "Reference-only planning aid for a clean-room original UI; never render this data as source attribution, source UI copy, or a source visual identity.",
+  "provenance": [
+    {"source_id": "SRC-03", "url": "https://github.com/Pbatch/Codenames", "commit": "4495585ef9a5770162ef5ff3e7c2f760e23ecb32", "paths": ["README.md", "templates/html/page.html", "templates/js/main.js"], "licence_state": "MIT software licence; reference only by project decision"},
+    {"source_id": "SRC-18", "url": "https://github.com/hbx-luv/codetango", "commit": "f6164e8fedf16620743beb4d242c3326c2301d02", "paths": ["README.md", "src/app/components/pregame/pregame.component.html", "src/app/components/game/game.component.html"], "licence_state": "GPL-3.0 software licence; reference only by project decision"},
+    {"source_id": "SRC-19", "url": "https://github.com/benjamintd/codegame.cards", "commit": "5c8bfc84737bf3e227dde4ef920b6b8e89a4b20b", "paths": ["README.md", "components/JoinGame.tsx", "components/GameBoard.tsx", "components/GameOver.tsx"], "licence_state": "no repository licence found"},
+    {"source_id": "SRC-24", "url": "https://github.com/raphaelaleixo/Codewords", "commit": "2f2cdd0a27be4663533c17d7f4eef1a6f00ed14b", "paths": ["README.md", "src/components/Setup.vue", "src/components/Game.vue", "src/components/game/TurnIndicator.vue"], "licence_state": "no repository licence found"},
+    {"source_id": "SRC-25", "url": "https://github.com/jthemphill/codenames", "commit": "0cde1ee877ac2d807b48043b8b56bcbdae7cf003", "paths": ["README.md"], "licence_state": "no repository licence found"},
+    {"source_id": "SRC-30", "url": "https://github.com/wahlstedt/codebook", "commit": "bda12263ff4e03130f5ce366c83f2a07afaeb3bc", "paths": ["README.md", "index.html"], "licence_state": "no repository licence found"},
+    {"source_id": "SRC-31", "url": "https://github.com/egorfedorov/gamestol", "commit": "3a90e8edb3ab91a4587f129c64db8618f71af544", "paths": ["README.md", "src/games/CodenamesGame.tsx", "src/components/PlayerSetup.tsx"], "licence_state": "no licence file found; README-only claim is insufficient for reuse"}
+  ]
+}
