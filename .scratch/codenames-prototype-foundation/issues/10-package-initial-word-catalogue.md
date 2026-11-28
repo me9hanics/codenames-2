@@ -17,3 +17,7 @@
   catalogue inputs. Use `Sources-assessment.md` and the preliminary manifest
   review when choosing a genuinely provenance-labelled catalogue. Semantic
   embeddings remain optional bot-experiment material, not a dependency here.
+- The current approved demo route is the 250-word, project-authored English
+  `data/words/en/demo.txt` recorded in `prototype-input-manifest.md`.
+  `LoL_words.txt` and every captured external pack remain excluded until a
+  later provenance and content-quality decision.

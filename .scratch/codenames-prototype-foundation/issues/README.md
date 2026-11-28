@@ -61,6 +61,12 @@ starting a later milestone early.
 | --- | --- | --- | --- |
 | 16 | [Run the game as a Discord Activity in a private test server](16-discord-private-test-server.md) | 08, 15 | ready-for-human |
 
+## M6 — Catalogue quality hardening
+
+| ID | Ticket | Depends on | Status |
+| --- | --- | --- | --- |
+| 20 | [Review catalogue sensitivity and normalization](20-review-catalogue-sensitivity-and-normalization.md) | 10 | ready-for-human |
+
 ## Frontier
 
 Tickets 01, 06, and 08 have no blockers. Tickets 06 and 08 are deliberately
